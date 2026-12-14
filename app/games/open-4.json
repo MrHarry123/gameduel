@@ -3,6 +3,7 @@
   "title": "Open vragen 4",
   "emoji": "🎮",
   "mode": "open",
+  "launched": true,
   "questions": [
     {
       "question": "In welk jaar werd Julius Caesar vermoord op de Iden van Maart?",

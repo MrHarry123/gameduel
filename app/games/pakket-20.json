@@ -1,0 +1,308 @@
+{
+  "id": "pakket-20",
+  "title": "Pakket 20",
+  "emoji": "🪁",
+  "mode": "classic",
+  "questions": [
+    {
+      "question": "Welke Spaanse conquistador veroverde in 1521 het Aztekenrijk?",
+      "answer": "Hernán Cortés",
+      "hints": [
+        "Hij kwam uit de Spaanse streek Extremadura",
+        "Hij landde in 1519 aan de Mexicaanse kust en liet zijn schepen onklaar maken zodat niemand kon terugkeren",
+        "Niet Pizarro, die later het Incarijk veroverde",
+        "Initialen H.C."
+      ]
+    },
+    {
+      "question": "Welke Nederlandse stad was in september 1944 het einddoel van Operatie Market Garden?",
+      "answer": "Arnhem",
+      "hints": [
+        "Hoofdstad van een Nederlandse provincie",
+        "Ligt aan de Nederrijn",
+        "De film 'A Bridge Too Far' gaat over de strijd om de brug hier",
+        "Zes letters, begint met een A"
+      ]
+    },
+    {
+      "question": "Welke crisis in oktober 1962 bracht de wereld het dichtst bij een kernoorlog?",
+      "answer": "Cubacrisis",
+      "hints": [
+        "Een episode uit de Koude Oorlog",
+        "Een confrontatie tussen Kennedy en Chroesjtsjov",
+        "Het draaide om Sovjetraketten op een Caribisch eiland",
+        "Eén woord van tien letters, begint met een C"
+      ]
+    },
+    {
+      "question": "Wat is de hoofdstad van Kazachstan?",
+      "answer": "Astana",
+      "hints": [
+        "Ligt op de steppe in het noorden van het land",
+        "Werd in 1997 hoofdstad in plaats van Almaty",
+        "Heette van 2019 tot 2022 Nur-Sultan",
+        "Zes letters, begint en eindigt met een A"
+      ]
+    },
+    {
+      "question": "Welk eiland in de Indische Oceaan staat bekend om zijn lemuren?",
+      "answer": "Madagaskar",
+      "hints": [
+        "Het vierde grootste eiland ter wereld",
+        "Ligt voor de kust van Mozambique",
+        "De hoofdstad is Antananarivo",
+        "Tien letters, begint met een M"
+      ]
+    },
+    {
+      "question": "Hoe heet de hoogste waterval ter wereld?",
+      "answer": "Angel Falls",
+      "hints": [
+        "Ligt in Venezuela",
+        "Bijna 1.000 meter hoog",
+        "Stort van een tafelberg, een tepui, naar beneden",
+        "Vernoemd naar een Amerikaanse piloot; twee Engelse woorden"
+      ]
+    },
+    {
+      "question": "Welke rivier stroomt door Bagdad?",
+      "answer": "Tigris",
+      "hints": [
+        "Een van de twee rivieren van Mesopotamië",
+        "Ontspringt in Turkije",
+        "Vloeit samen met de Eufraat tot de Shatt al-Arab",
+        "Zes letters, begint met een T"
+      ]
+    },
+    {
+      "question": "Welke Engelse natuurkundige ontdekte de elektromagnetische inductie?",
+      "answer": "Michael Faraday",
+      "hints": [
+        "Een 19e-eeuwse wetenschapper zonder universitaire opleiding",
+        "Werkte aan de Royal Institution in Londen",
+        "Naar hem is de eenheid van elektrische capaciteit vernoemd",
+        "Initialen M.F."
+      ]
+    },
+    {
+      "question": "Welk type ster is onze zon?",
+      "answer": "Gele dwerg",
+      "hints": [
+        "Een doodgewone ster van gemiddelde grootte op de hoofdreeks",
+        "Het oppervlak is zo'n 5.500 graden Celsius",
+        "Wordt over miljarden jaren een rode reus",
+        "Twee woorden: een kleur en een klein wezen"
+      ]
+    },
+    {
+      "question": "Hoe heet in de biologie de volledige verandering van rups tot vlinder?",
+      "answer": "Metamorfose",
+      "hints": [
+        "Ook kikkers maken het door, van kikkervisje tot kikker",
+        "Een woord van Griekse oorsprong",
+        "De Romeinse dichter Ovidius schreef een groot werk met deze titel in het meervoud",
+        "Elf letters, begint met een M"
+      ]
+    },
+    {
+      "question": "Welke Vlaamse schilder maakte 'Het Lam Gods' in de Sint-Baafskathedraal in Gent?",
+      "answer": "Jan van Eyck",
+      "hints": [
+        "Een 15e-eeuwse Vlaamse Primitief",
+        "Werkte in Brugge als hofschilder van Filips de Goede",
+        "Schilderde ook het 'Arnolfini-portret'",
+        "Initialen J.v.E."
+      ]
+    },
+    {
+      "question": "Welke Britse schrijfster schreef in 1818 de roman 'Frankenstein'?",
+      "answer": "Mary Shelley",
+      "hints": [
+        "Begon aan het verhaal op haar achttiende, tijdens een regenachtige zomer in Zwitserland",
+        "Haar moeder was de feministische schrijfster Wollstonecraft",
+        "Trouwde met een Romantische dichter die dezelfde achternaam kreeg als zij",
+        "Initialen M.S."
+      ]
+    },
+    {
+      "question": "Welke Engelse schrijver schreef 'Robinson Crusoe'?",
+      "answer": "Daniel Defoe",
+      "hints": [
+        "Schreef in de vroege 18e eeuw",
+        "Was ook koopman, journalist en geheim agent",
+        "Schreef ook 'Moll Flanders'",
+        "Initialen D.D."
+      ]
+    },
+    {
+      "question": "Welke Haarlemse schilder maakte 'De lachende cavalier'?",
+      "answer": "Frans Hals",
+      "hints": [
+        "Een schilder uit de Gouden Eeuw, geboren in Antwerpen",
+        "Bekend om zijn losse, snelle penseelstreek",
+        "In Haarlem is een museum naar hem vernoemd",
+        "Initialen F.H."
+      ]
+    },
+    {
+      "question": "Welke film uit 1976 over een bokser uit Philadelphia won de Oscar voor Beste Film?",
+      "answer": "Rocky",
+      "hints": [
+        "Sylvester Stallone schreef het scenario en speelde de hoofdrol",
+        "De tegenstander heet Apollo Creed",
+        "Bekend om de trainingsscène op de trappen van het kunstmuseum",
+        "Vijf letters, ook de naam van de hoofdpersoon"
+      ]
+    },
+    {
+      "question": "Welke acteur speelt Michael Corleone in 'The Godfather'?",
+      "answer": "Al Pacino",
+      "hints": [
+        "Geboren in 1940 in New York",
+        "Speelde ook Tony Montana in 'Scarface'",
+        "Won zijn enige Oscar voor 'Scent of a Woman'",
+        "Initialen A.P."
+      ]
+    },
+    {
+      "question": "Welke film van Bernardo Bertolucci uit 1987 won negen Oscars?",
+      "answer": "The Last Emperor",
+      "hints": [
+        "Een historisch epos dat in China speelt",
+        "Hoofdpersoon is Puyi",
+        "De eerste westerse film die in de Verboden Stad mocht draaien",
+        "Drie Engelse woorden; het laatste begint met een E"
+      ]
+    },
+    {
+      "question": "In welke Hitchcock-film wordt Janet Leigh onder de douche vermoord?",
+      "answer": "Psycho",
+      "hints": [
+        "Een zwart-witfilm uit 1960",
+        "Anthony Perkins speelt Norman Bates",
+        "Speelt grotendeels in het Bates Motel",
+        "Zes letters, begint met een P"
+      ]
+    },
+    {
+      "question": "Welk koperblaasinstrument heeft een schuif in plaats van ventielen?",
+      "answer": "Trombone",
+      "hints": [
+        "Klinkt lager dan een trompet en hoger dan een tuba",
+        "Bekend om het glijdende 'glissando'-effect",
+        "In het Nederlands ook wel schuiftrompet genoemd",
+        "Acht letters, begint met een T"
+      ]
+    },
+    {
+      "question": "Welke Hongaarse componist schreef de 'Hongaarse rapsodieën' voor piano?",
+      "answer": "Franz Liszt",
+      "hints": [
+        "Leefde van 1811 tot 1886",
+        "Een pianovirtuoos die het symfonisch gedicht bedacht",
+        "Werd de schoonvader van Richard Wagner",
+        "Initialen F.L."
+      ]
+    },
+    {
+      "question": "Welke gitarist speelde de gitaarpartijen van 'Stairway to Heaven' van Led Zeppelin?",
+      "answer": "Jimmy Page",
+      "hints": [
+        "Speelde eerder bij The Yardbirds",
+        "Speelde het nummer live op een gitaar met twee halzen",
+        "Schreef het nummer samen met zanger Robert Plant",
+        "Initialen J.P."
+      ]
+    },
+    {
+      "question": "Welke Schotse golfplaats ontving het Brits Open vaker dan welke andere baan ook?",
+      "answer": "St Andrews",
+      "hints": [
+        "Ligt aan de oostkust van Schotland, in Fife",
+        "Hier staat ook de oudste universiteit van Schotland",
+        "De beroemdste baan heet de Old Course",
+        "Naam verwijst naar de beschermheilige van Schotland"
+      ]
+    },
+    {
+      "question": "Welke bokser versloeg in 1990 in Tokio de tot dan toe ongeslagen Mike Tyson?",
+      "answer": "James 'Buster' Douglas",
+      "hints": [
+        "Een Amerikaanse zwaargewicht uit Columbus, Ohio",
+        "Hij gold als een underdog van zo'n 42 tegen 1",
+        "Verloor de titel later dat jaar al aan Evander Holyfield",
+        "Zijn bijnaam rijmt op 'duster'"
+      ]
+    },
+    {
+      "question": "Hoeveel spelers per team liggen er bij waterpolo tegelijk in het water?",
+      "answer": "Zeven",
+      "hints": [
+        "Inclusief de keeper",
+        "Evenveel als bij handbal op het veld",
+        "Een oneven aantal tussen vijf en tien",
+        "Evenveel als het aantal dagen in een week"
+      ]
+    },
+    {
+      "question": "Hoe heet de bedevaart naar Mekka die elke moslim minstens één keer in zijn leven moet maken?",
+      "answer": "Hadj",
+      "hints": [
+        "Een van de vijf zuilen van de islam",
+        "Vindt plaats in de laatste maand van de islamitische kalender",
+        "Pelgrims dragen eenvoudige witte doeken, de ihram",
+        "Vier letters, begint met een H"
+      ]
+    },
+    {
+      "question": "Hoe heet de hal van de gesneuvelde krijgers in de Noorse mythologie?",
+      "answer": "Walhalla",
+      "hints": [
+        "Geregeerd door Odin",
+        "Gesneuvelde krijgers worden er door strijdmaagden heen gebracht",
+        "Volgens de mythe heeft de hal 540 deuren",
+        "Acht letters, begint met een W"
+      ]
+    },
+    {
+      "question": "Welke aartsengel kondigde aan Maria de geboorte van Jezus aan?",
+      "answer": "Gabriël",
+      "hints": [
+        "Ook in de islam bekend, als Djibril",
+        "Bracht volgens de islam de Koran over aan Mohammed",
+        "Zijn naam betekent 'God is mijn kracht'",
+        "Zeven letters, begint met een G"
+      ]
+    },
+    {
+      "question": "Wie was de Griekse muze van de geschiedschrijving?",
+      "answer": "Clio",
+      "hints": [
+        "Een van de negen muzen",
+        "Vaak afgebeeld met een boekrol",
+        "Dochter van Zeus en Mnemosyne",
+        "Vier letters, begint met een C"
+      ]
+    },
+    {
+      "question": "Welke drank vormt de basis van een mojito?",
+      "answer": "Rum",
+      "hints": [
+        "Een gedistilleerde drank uit het Caribisch gebied",
+        "Wordt gemaakt van suikerriet of melasse",
+        "In verhalen de favoriete drank van piraten",
+        "Drie letters, begint met een R"
+      ]
+    },
+    {
+      "question": "Welk Aziatisch bordspel speel je met zwarte en witte stenen op een rooster van 19 bij 19 lijnen?",
+      "answer": "Go",
+      "hints": [
+        "Ontstaan in China, meer dan 2.500 jaar geleden",
+        "Het doel is zoveel mogelijk gebied te omsingelen",
+        "In 2016 versloeg een computerprogramma van Google voor het eerst een wereldtopper in dit spel",
+        "Twee letters"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-const CACHE_NAME = "quiz-duel-v60";
+const CACHE_NAME = "quiz-duel-v61";
 
 // Bestanden die altijd vers gehaald moeten worden bij internet (app shell).
 // Bij offline: fallback naar cache. Zonder deze regel zie je in een iOS PWA
@@ -19,6 +19,11 @@ const ASSETS = [
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./games/index.json",
+  "./games/pakket-20.json",
+  "./games/pakket-19.json",
+  "./games/pakket-18.json",
+  "./games/pakket-17.json",
+  "./games/pakket-16.json",
   "./games/pakket-15.json",
   "./games/pakket-14.json",
   "./games/pakket-13.json",

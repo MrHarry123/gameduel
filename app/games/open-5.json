@@ -3,6 +3,7 @@
   "title": "Open vragen 5",
   "emoji": "🎤",
   "mode": "open",
+  "launched": true,
   "questions": [
     {
       "question": "In welk jaar begon de Amerikaanse Burgeroorlog?",
